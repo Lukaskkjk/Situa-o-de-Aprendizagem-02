@@ -1,0 +1,120 @@
+<!--
+Descricao: Situação de Aprendizagem 02 Desenvolver uma tela de login e perfil de usuário contendo uma tabela de alguma coisa com campo de pesquisa.
+nome_arquivo: consulta.html
+nome_exercicio: Situação de Aprendizagem 02
+nome_aluno: Lucas Samoel Bento de Farias
+email_aluno: lucas.farias5@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta - Sistema Web</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="topo">
+
+        <div class="marca">Sistema Web</div>
+
+        <nav>
+            <a href="perfil.html">Perfil</a>
+            <a href="consulta.html" class="ativo">Consulta</a>
+            <a href="index.html">Sair</a>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <h1>Consulta de usuários</h1>
+
+        <p class="descricao">
+            Consulte os dados cadastrados no sistema.
+        </p>
+
+        <section class="cartao">
+
+            <label for="pesquisa">Pesquisar usuário</label>
+
+            <input type="search" id="pesquisa"
+            placeholder="Digite um nome, e-mail ou setor...">
+
+            <div class="tabela-responsiva">
+
+                <table id="tabela-usuarios">
+
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>E-mail</th>
+                            <th>Setor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>João da Silva</td>
+                            <td>joao@email.com</td>
+                            <td>Atendimento</td>
+                            <td>Ativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Maria Oliveira</td>
+                            <td>maria@email.com</td>
+                            <td>Financeiro</td>
+                            <td>Ativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Pedro Santos</td>
+                            <td>pedro@email.com</td>
+                            <td>Estoque</td>
+                            <td>Inativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Ana Costa</td>
+                            <td>ana@email.com</td>
+                            <td>Recursos Humanos</td>
+                            <td>Ativo</td>
+                        </tr>
+
+                        <tr>
+                            <td>Lucas Pereira</td>
+                            <td>lucas@email.com</td>
+                            <td>Atendimento</td>
+                            <td>Ativo</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="mensagem-vazia" class="mensagem-vazia">
+                Nenhum resultado encontrado.
+            </p>
+
+        </section>
+
+        <a class="botao-link" href="perfil.html">
+            Voltar ao perfil
+        </a>
+
+    </main>
+
+    <footer class="rodape">
+        Sistema Web - Projeto acadêmico
+    </footer>
+
+</body>
+</html>

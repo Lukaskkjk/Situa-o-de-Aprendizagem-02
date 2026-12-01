@@ -1,0 +1,47 @@
+<!--
+Descricao: Situação de Aprendizagem 02 Desenvolver uma tela de login e perfil de usuário contendo uma tabela de alguma coisa com campo de pesquisa.
+nome_arquivo: index.html
+nome_exercicio: Situação de Aprendizagem 02
+nome_aluno: Lucas Samoel Bento de Farias
+email_aluno: lucas.farias5@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-login">
+
+    <main class="caixa-login">
+
+        <div class="logo">SW</div>
+
+        <h1>Sistema Web</h1>
+        <p class="subtitulo">Entre com seus dados para continuar</p>
+
+        <form action="perfil.html" method="get">
+
+            <label for="usuario">Usuário</label>
+            <input type="text" id="usuario" name="usuario"
+            placeholder="Digite seu usuário" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha"
+            placeholder="Digite sua senha" required>
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+        <p class="aviso-login">
+            Projeto acadêmico - acesso demonstrativo
+        </p>
+
+    </main>
+
+</body>
+</html>
